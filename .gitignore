@@ -1,0 +1,26 @@
+# Personal inputs, answers, recordings and generated files
+private/
+input/
+output/
+*.docx
+*.doc
+*.pdf
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.mp4
+*.zip
+*.xlsx
+*.csv
+~$*
+
+# Python and local configuration
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.DS_Store
+Thumbs.db
