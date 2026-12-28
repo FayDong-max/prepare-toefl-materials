@@ -1,0 +1,8 @@
+interface:
+  display_name: "托福阅读与听力材料整理"
+  short_description: "将上传的托福阅读与听力材料整理成可打印的练习卷、答案和中文教案"
+  default_prompt: "请用 $prepare-toefl-materials 将上传的托福材料整理成可编辑的 A4 Word 学生卷。"
+  icon_small: "./assets/icon.svg"
+  icon_large: "./assets/icon.svg"
+policy:
+  allow_implicit_invocation: true
